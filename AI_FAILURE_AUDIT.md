@@ -1,4 +1,4 @@
-﻿AI Failure Audit
+AI Failure Audit
 ================
 
 Project: Lab 4 - Homework 1
@@ -41,3 +41,42 @@ Inject the preload script immediately after viewport metadata.
 
 Verification:
 Pending Lighthouse and browser network verification.
+
+Failure ID: AI-002
+Affected Environment: Vitest, jsdom and axe-core
+
+Problem:
+Accessibility testing emitted an unimplemented Canvas API warning.
+
+Root Cause:
+The test environment lacked the Canvas implementation required
+by an accessibility checking operation.
+
+Impact:
+All 62 automated tests passed, but the test output contained
+an unexpected runtime warning.
+
+Correction:
+Installed @napi-rs/canvas as a development dependency.
+
+Verification:
+Automated tests passed without the Canvas API warning.
+
+Failure ID: AI-003
+Affected File: src/components/PhotoCard.jsx
+
+Problem:
+Axe-core detected label-content-name-mismatch violations
+on all twelve photo-opening buttons.
+
+Root Cause:
+The visible button text did not match its accessible name.
+
+Impact:
+WCAG 2.5.3 Label in Name violation.
+
+Correction:
+Aligned visible photo button labels with their accessible names.
+
+Verification:
+Verified: 62/62 automated tests passed, including all 12 accessibility tests. Lint, production build and all 60 image asset checks passed.

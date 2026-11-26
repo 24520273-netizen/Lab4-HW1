@@ -1,0 +1,7 @@
+
+Report                             Performance Accessibility  LCP_ms TBT_ms                  CLS
+------                             ----------- -------------  ------ ------                  ---
+submission-gallery-desktop.report          100           100  486.25      0                    0
+submission-gallery-mobile.report         99.00           100 1958.63     38                    0
+submission-lightbox-desktop.report         100           100  525.87      0 0.005126228001050696
+submission-lightbox-mobile.report        99.00           100 2035.04      0                    0
