@@ -27,12 +27,12 @@ STEP 3 - URL State and Category Filtering
 - [x] Verify deep linking.
 
 STEP 4 - Native Dialog Lightbox
-- [ ] Define lightbox contracts.
-- [ ] Write failing tests.
-- [ ] Implement native HTML dialog.
-- [ ] Synchronize photoId with URL.
-- [ ] Preserve category when closing.
-- [ ] Support Escape and keyboard navigation.
+- [x] Define lightbox contracts.
+- [x] Write failing tests.
+- [x] Implement native HTML dialog.
+- [x] Synchronize photoId with URL.
+- [x] Preserve category when closing.
+- [x] Support Escape and keyboard navigation.
 
 STEP 5 - Accessibility and Performance
 - [ ] Verify WCAG 2.2 AA requirements.
@@ -100,3 +100,4 @@ Native Dialog Lightbox Contract
 - Support Escape and keyboard navigation.
 - Restore focus to an appropriate element after closing.
 - Verify native dialog behavior in a real browser.
+
