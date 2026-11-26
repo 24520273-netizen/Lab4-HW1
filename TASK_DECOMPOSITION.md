@@ -67,3 +67,16 @@ Git Commit Plan
 
 
 
+
+Gallery URL State Contract
+--------------------------
+
+- The URL is the single source of truth for category selection.
+- Supported categories: all, nature, architecture, urban, evidence.
+- Missing or invalid categories fall back to all photos.
+- Selecting all removes the category query parameter.
+- Category changes preserve unrelated query parameters.
+- Active category controls expose aria-pressed.
+- Browser back and forward restore category selection.
+- Direct URLs restore the corresponding gallery filter.
+- Filtering must not duplicate URL state in local React state.
