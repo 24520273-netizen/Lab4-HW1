@@ -1,4 +1,9 @@
-﻿export default function PhotoCard({ photo, onPhotoSelect }) {
+﻿export default function PhotoCard({
+  photo,
+  onPhotoSelect,
+  priority = false,
+  background = false,
+}) {
   return (
     <li className="photo-card">
       <article>
@@ -11,15 +16,29 @@
           onClick={() => onPhotoSelect(photo.id)}
         >
           <div className="photo-image-wrapper">
-            <img
+            <picture>
+              <source
+                media="(max-width: 480px)"
+                srcSet={photo.mobileSrc}
+              />
+              <source
+                media="(max-width: 600px)"
+                srcSet={photo.mobileLargeSrc}
+              />
+              <img
               className="photo-image"
-              src={photo.src}
+              src={photo.thumbnail}
+              srcSet={photo.srcSet}
+              sizes="(max-width: 600px) calc(100vw - 40px), (max-width: 900px) calc((100vw - 88px) / 2), (max-width: 1240px) calc((100vw - 112px) / 3), 376px"
               alt={photo.alt}
-              width={1000}
-              height={750}
-              loading="lazy"
+              width={400}
+              height={300}
+              loading={priority ? 'eager' : 'lazy'}
+              fetchPriority={priority ? 'high' : background ? 'low' : 'auto'}
               decoding="async"
             />
+            </picture>
+
             <span className="photo-view-label" aria-hidden="true">
               View photo
             </span>
@@ -38,3 +57,7 @@
     </li>
   )
 }
+
+
+
+

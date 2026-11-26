@@ -85,13 +85,28 @@ export default function PhotoLightbox({
         {photo && (
           <>
             <div className="lightbox-image-wrapper">
+              <picture>
+              <source
+                media="(max-width: 480px)"
+                srcSet={photo.mobileSrc}
+              />
+              <source
+                media="(max-width: 600px)"
+                srcSet={photo.mobileLargeSrc}
+              />
               <img
                 src={photo.src}
+                srcSet={photo.srcSet}
+                sizes="(max-width: 600px) calc(100vw - 24px), (max-width: 1048px) calc(100vw - 48px), 1000px"
+                loading="eager"
+                fetchPriority="high"
+                decoding="async"
                 alt={photo.alt}
                 width={1000}
                 height={750}
                 className="lightbox-image"
               />
+            </picture>
             </div>
 
             <div className="lightbox-information">
@@ -111,3 +126,11 @@ export default function PhotoLightbox({
     </dialog>
   )
 }
+
+
+
+
+
+
+
+

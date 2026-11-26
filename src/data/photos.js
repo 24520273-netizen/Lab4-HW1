@@ -26,8 +26,18 @@ export const photos = photoRecords.map(
     id,
     title,
     category,
-    src: `/images/${filename}`,
+    src: `/images/${filename.replace('.jpg', '-1000.webp')}`,
+    thumbnail: `/images/${filename.replace('.jpg', '-400.webp')}`,
+    mobileSrc: `/images/${filename.replace('.jpg', '-480.webp')}`,
+    mobileLargeSrc: `/images/${filename.replace('.jpg', '-600.webp')}`,
+    srcSet: [400, 480, 600, 800, 1000]
+      .map(width => `/images/${filename.replace('.jpg', `-${width}.webp`)} ${width}w`)
+      .join(', '),
     alt,
     description: `${title} from the FRAME collection.`,
   })
 )
+
+
+
+

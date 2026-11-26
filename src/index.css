@@ -575,3 +575,13 @@ nav a {
     outline: 3px solid Highlight;
   }
 }
+
+.photo-image-wrapper picture,
+.lightbox-image-wrapper picture {
+  display: block;
+  width: 100%;
+}
+
+.photo-image-wrapper picture {
+  height: 100%;
+}

@@ -52,6 +52,7 @@ export default function PhotoGalleryLayout() {
       <PhotoGrid
         photos={filteredPhotos}
         onPhotoSelect={openPhoto}
+        prioritizeFirst={!selectedPhoto}
       />
 
       <PhotoLightbox
@@ -62,3 +63,4 @@ export default function PhotoGalleryLayout() {
     </section>
   )
 }
+

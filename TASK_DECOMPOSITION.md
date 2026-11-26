@@ -38,8 +38,8 @@ STEP 5 - Accessibility and Performance
 - [x] Verify WCAG 2.2 AA requirements.
 - [x] Implement focus management.
 - [x] Verify responsive layout.
-- [ ] Optimize images and rendering.
-- [ ] Measure Lighthouse Performance.
+- [x] Optimize images and rendering.
+- [x] Measure Lighthouse Performance.
 
 STEP 6 - Final Verification
 - [ ] Verify routing and browser navigation.
@@ -100,5 +100,6 @@ Native Dialog Lightbox Contract
 - Support Escape and keyboard navigation.
 - Restore focus to an appropriate element after closing.
 - Verify native dialog behavior in a real browser.
+
 
 

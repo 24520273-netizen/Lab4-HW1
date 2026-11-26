@@ -22,3 +22,22 @@ Future Entry Template
 - Correction:
 - Verification:
 - Prevention:
+
+Failure ID: AI-001
+Affected File: scripts/optimize-build.mjs
+
+Problem:
+Responsive image preload was injected before viewport metadata.
+
+Root Cause:
+The generated optimization script did not account for viewport
+initialization order.
+
+Potential Impact:
+Incorrect responsive image selection and unnecessary image downloads.
+
+Correction:
+Inject the preload script immediately after viewport metadata.
+
+Verification:
+Pending Lighthouse and browser network verification.
