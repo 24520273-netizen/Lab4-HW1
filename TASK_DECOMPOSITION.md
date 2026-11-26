@@ -12,9 +12,9 @@ STEP 1 - Project Initialization
 - [x] Verify lint, tests and build.
 
 STEP 2 - Multi-Route Architecture
-- [ ] Define routing contracts.
-- [ ] Implement shared layout and navigation.
-- [ ] Implement Home, Gallery, About and Not Found pages.
+- [x] Define routing contracts.
+- [x] Implement shared layout and navigation.
+- [x] Implement Home, Gallery, About and Not Found pages.
 - [ ] Create photo dataset.
 - [ ] Implement responsive gallery grid.
 
@@ -64,4 +64,5 @@ Git Commit Plan
 10. perf: optimize gallery rendering and images
 11. test: verify production gallery workflows
 12. docs: finalize homework and audit evidence
+
 
