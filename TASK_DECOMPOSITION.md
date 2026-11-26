@@ -35,9 +35,9 @@ STEP 4 - Native Dialog Lightbox
 - [x] Support Escape and keyboard navigation.
 
 STEP 5 - Accessibility and Performance
-- [ ] Verify WCAG 2.2 AA requirements.
-- [ ] Implement focus management.
-- [ ] Verify responsive layout.
+- [x] Verify WCAG 2.2 AA requirements.
+- [x] Implement focus management.
+- [x] Verify responsive layout.
 - [ ] Optimize images and rendering.
 - [ ] Measure Lighthouse Performance.
 
@@ -100,4 +100,5 @@ Native Dialog Lightbox Contract
 - Support Escape and keyboard navigation.
 - Restore focus to an appropriate element after closing.
 - Verify native dialog behavior in a real browser.
+
 
