@@ -585,3 +585,9 @@ nav a {
 .photo-image-wrapper picture {
   height: 100%;
 }
+
+.photo-view-label {
+  max-width: calc(100% - 28px);
+  overflow-wrap: anywhere;
+  text-align: center;
+}

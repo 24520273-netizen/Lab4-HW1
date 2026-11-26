@@ -1,4 +1,4 @@
-﻿export default function PhotoCard({
+export default function PhotoCard({
   photo,
   onPhotoSelect,
   priority = false,
@@ -40,7 +40,7 @@
             </picture>
 
             <span className="photo-view-label" aria-hidden="true">
-              View photo
+              Open {photo.title}
             </span>
           </div>
         </button>
@@ -57,7 +57,3 @@
     </li>
   )
 }
-
-
-
-
