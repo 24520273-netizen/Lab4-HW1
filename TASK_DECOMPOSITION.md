@@ -15,8 +15,8 @@ STEP 2 - Multi-Route Architecture
 - [x] Define routing contracts.
 - [x] Implement shared layout and navigation.
 - [x] Implement Home, Gallery, About and Not Found pages.
-- [ ] Create photo dataset.
-- [ ] Implement responsive gallery grid.
+- [x] Create photo dataset.
+- [x] Implement responsive gallery grid.
 
 STEP 3 - URL State and Category Filtering
 - [ ] Define filtering contracts.
@@ -64,5 +64,6 @@ Git Commit Plan
 10. perf: optimize gallery rendering and images
 11. test: verify production gallery workflows
 12. docs: finalize homework and audit evidence
+
 
 

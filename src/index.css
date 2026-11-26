@@ -167,3 +167,136 @@ p {
     min-height: 360px;
   }
 }
+
+.gallery-heading {
+  margin-bottom: 48px;
+}
+
+.gallery-heading p {
+  color: #525252;
+}
+
+.gallery-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 20px 0;
+  margin-bottom: 24px;
+  border-top: 1px solid #deded8;
+  border-bottom: 1px solid #deded8;
+}
+
+.gallery-label {
+  font-weight: 700;
+}
+
+.photo-count {
+  color: #525252;
+  font-size: 14px;
+}
+
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 32px 24px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.photo-card {
+  min-width: 0;
+}
+
+.photo-card article {
+  height: 100%;
+  background: #ffffff;
+  border: 1px solid #deded8;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: box-shadow 180ms ease;
+}
+
+.photo-card article:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.photo-image-wrapper {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: #e5e5e5;
+}
+
+.photo-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 250ms ease;
+}
+
+.photo-card article:hover .photo-image {
+  transform: scale(1.035);
+}
+
+.photo-card-content {
+  padding: 20px;
+}
+
+.photo-category {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: #525252;
+}
+
+.photo-card h2 {
+  font-size: 21px;
+  line-height: 1.3;
+  margin: 10px 0;
+  letter-spacing: -0.5px;
+}
+
+.photo-card p {
+  font-size: 14px;
+  color: #525252;
+  margin: 0;
+}
+
+.gallery-empty {
+  padding: 48px 24px;
+  text-align: center;
+  border: 1px dashed #b8b8b8;
+}
+
+@media (max-width: 900px) {
+  .photo-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .photo-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+
+  .gallery-heading {
+    margin-bottom: 28px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .photo-card article,
+  .photo-image {
+    transition: none;
+  }
+
+  .photo-card article:hover .photo-image {
+    transform: none;
+  }
+}
