@@ -81,3 +81,22 @@ Gallery URL State Contract
 - Direct URLs restore the corresponding gallery filter.
 - Filtering must not duplicate URL state in local React state.
 
+
+Native Dialog Lightbox Contract
+-------------------------------
+
+- Use the native HTML dialog element.
+- Use useRef to reference the dialog.
+- Use showModal and close to control its visibility.
+- Use photoId in the URL as the single source of truth.
+- Opening a photo adds photoId to the current URL.
+- Closing the dialog removes only photoId.
+- Preserve category and unrelated query parameters.
+- Support direct URLs and browser history.
+- Invalid photo identifiers must not crash the application.
+- Provide an accessible dialog name.
+- Provide an accessible close button.
+- Handle native cancel and close events.
+- Support Escape and keyboard navigation.
+- Restore focus to an appropriate element after closing.
+- Verify native dialog behavior in a real browser.
