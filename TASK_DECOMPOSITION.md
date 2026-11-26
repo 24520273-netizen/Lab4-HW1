@@ -19,12 +19,12 @@ STEP 2 - Multi-Route Architecture
 - [x] Implement responsive gallery grid.
 
 STEP 3 - URL State and Category Filtering
-- [ ] Define filtering contracts.
-- [ ] Write failing tests.
-- [ ] Implement useSearchParams.
-- [ ] Synchronize category with URL.
-- [ ] Handle invalid query parameters.
-- [ ] Verify deep linking.
+- [x] Define filtering contracts.
+- [x] Write failing tests.
+- [x] Implement useSearchParams.
+- [x] Synchronize category with URL.
+- [x] Handle invalid query parameters.
+- [x] Verify deep linking.
 
 STEP 4 - Native Dialog Lightbox
 - [ ] Define lightbox contracts.
@@ -80,3 +80,4 @@ Gallery URL State Contract
 - Browser back and forward restore category selection.
 - Direct URLs restore the corresponding gallery filter.
 - Filtering must not duplicate URL state in local React state.
+
