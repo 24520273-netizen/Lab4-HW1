@@ -1,0 +1,67 @@
+﻿Task Decomposition
+==================
+
+HOMEWORK 1 - Production Multi-Route Photo & Evidence Gallery SPA
+
+STEP 1 - Project Initialization
+- [x] Initialize React and Vite.
+- [x] Install React Router v7.
+- [x] Install testing dependencies.
+- [x] Create mandatory documentation.
+- [x] Configure testing environment.
+- [x] Verify lint, tests and build.
+
+STEP 2 - Multi-Route Architecture
+- [ ] Define routing contracts.
+- [ ] Implement shared layout and navigation.
+- [ ] Implement Home, Gallery, About and Not Found pages.
+- [ ] Create photo dataset.
+- [ ] Implement responsive gallery grid.
+
+STEP 3 - URL State and Category Filtering
+- [ ] Define filtering contracts.
+- [ ] Write failing tests.
+- [ ] Implement useSearchParams.
+- [ ] Synchronize category with URL.
+- [ ] Handle invalid query parameters.
+- [ ] Verify deep linking.
+
+STEP 4 - Native Dialog Lightbox
+- [ ] Define lightbox contracts.
+- [ ] Write failing tests.
+- [ ] Implement native HTML dialog.
+- [ ] Synchronize photoId with URL.
+- [ ] Preserve category when closing.
+- [ ] Support Escape and keyboard navigation.
+
+STEP 5 - Accessibility and Performance
+- [ ] Verify WCAG 2.2 AA requirements.
+- [ ] Implement focus management.
+- [ ] Verify responsive layout.
+- [ ] Optimize images and rendering.
+- [ ] Measure Lighthouse Performance.
+
+STEP 6 - Final Verification
+- [ ] Verify routing and browser navigation.
+- [ ] Verify direct URL loading.
+- [ ] Run automated tests.
+- [ ] Verify lint and production build.
+- [ ] Collect evidence.
+- [ ] Finalize README and AI failure audit.
+
+Git Commit Plan
+---------------
+
+01. chore: initialize gallery project
+02. docs: define architecture and project contracts
+03. feat: implement multi-route gallery layout
+04. feat: add responsive photo gallery
+05. test: define URL state and filter contracts
+06. feat: implement URL-based category filtering
+07. test: define native lightbox behavior
+08. feat: implement URL-synced native lightbox
+09. fix: improve accessibility and focus management
+10. perf: optimize gallery rendering and images
+11. test: verify production gallery workflows
+12. docs: finalize homework and audit evidence
+
